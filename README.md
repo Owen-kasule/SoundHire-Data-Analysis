@@ -6,7 +6,7 @@ The dataset consists of 52 booking records from a sound equipment rental busines
 
 I wrote this software to develop three core competencies: (1) data cleaning and validation with pandas, (2) statistical analysis and aggregation techniques, and (3) creating interactive web-based dashboards using Chart.js. The goal was to build a system that automatically analyzes booking patterns, identifies revenue drivers, and presents insights through an interactive interface that allows users to filter data in real-time without writing any code.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/ZVCrbNDyC0E?si=RA7db2hM5tnyAGFi)
 
 # Data Analysis Results
 
